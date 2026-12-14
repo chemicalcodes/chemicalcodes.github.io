@@ -26,6 +26,9 @@ export default function Home() {
       "Chemical Data Analysis",
       "Deep Learning",
       "Biostatistics",
+      "Environmental Risk Assessment",
+      "Physiological & Health Monitoring",
+      "Climate Change",
     ],
   };
 
@@ -213,6 +216,63 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Application Areas Section */}
+      <section id="applications" className="py-40 px-6 md:px-16 lg:px-24 bg-white relative overflow-hidden">
+        <div className="absolute top-0 left-1/3 w-[500px] h-[500px] bg-emerald-50/70 rounded-full blur-[120px] pointer-events-none" />
+
+        <div className="max-w-[1400px] mx-auto relative">
+          <div className="mb-28">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-emerald-600 mb-5 block">
+              Application areas
+            </span>
+            <h2 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-zinc-900 tracking-tighter leading-none max-w-[14ch]">
+              Where we apply it
+            </h2>
+          </div>
+
+          <div className="space-y-0">
+            {[
+              {
+                num: "01",
+                title: "Environmental Risk",
+                text: "Assessing chemical exposure and environmental hazards through statistical modelling and machine learning on monitoring and analytical data.",
+              },
+              {
+                num: "02",
+                title: "Physiological & Health Monitoring",
+                text: "Analysing physiological signals and biomarker data to track health status, detect early deviations, and support preventive decision-making.",
+              },
+              {
+                num: "03",
+                title: "Climate Change",
+                text: "Data-driven analysis of climate-related environmental and chemical data to quantify impacts and support adaptation and mitigation research.",
+              },
+            ].map((item, i) => (
+              <div
+                key={item.num}
+                className={`group grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 py-14 border-t border-zinc-200 hover:border-zinc-300 transition-colors duration-500 items-baseline ${
+                  i === 0 ? "animate-fade-up delay-1" : i === 1 ? "animate-fade-up delay-2" : "animate-fade-up delay-3"
+                }`}
+              >
+                <div className="md:col-span-1">
+                  <span className="text-sm font-mono text-zinc-400 group-hover:text-emerald-600 transition-colors duration-500">{item.num}</span>
+                </div>
+                <div className="md:col-span-4">
+                  <h3 className="text-3xl md:text-4xl font-bold text-zinc-900 tracking-tight group-hover:text-emerald-700 transition-colors duration-500">
+                    {item.title}
+                  </h3>
+                </div>
+                <div className="md:col-span-7">
+                  <p className="text-lg text-zinc-500 leading-relaxed font-light max-w-[52ch] group-hover:text-zinc-700 transition-colors duration-500">
+                    {item.text}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* About Section */}
       <section id="about" className="py-40 px-6 md:px-16 lg:px-24 bg-stone-50 relative overflow-hidden">
         <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-emerald-50/60 rounded-full blur-[120px] pointer-events-none" />
@@ -235,7 +295,7 @@ export default function Home() {
             <div className="lg:col-span-7 lg:pl-8">
               <div className="surface rounded-3xl p-10 md:p-14">
                 <p className="text-xl md:text-2xl font-light leading-relaxed text-zinc-600 max-w-[48ch]">
-                  At chemical codes, we specialize in learning from chemical and biological data by combining bioinformatics, chemometrics, machine learning, and innovative research approaches.
+                  At chemical codes, we specialize in learning from chemical and biological data by combining bioinformatics, chemometrics, machine learning, and innovative research approaches — applied to environmental risk, physiological &amp; health monitoring, and climate change.
                 </p>
                 <div className="mt-10 pt-8 border-t border-zinc-100 flex flex-wrap gap-6">
                   <div>
